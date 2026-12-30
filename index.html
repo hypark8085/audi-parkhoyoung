@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1013">
+<meta name="color-scheme" content="dark">
+<title>아우디 박호영 | KCC오토리움 송파대로전시장</title>
+<meta name="description" content="아우디 박호영 — 아우디 공식딜러 KCC오토리움 송파대로전시장 박호영 차장. 2008년부터 아우디 한 브랜드 18년차. 2027 Audi Open Haus 전시 안내, 신차 상담·시승·견적.">
+<link rel="canonical" href="https://hypark8085.github.io/audi-parkhoyoung/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="아우디 박호영">
+<meta property="og:title" content="아우디 박호영">
+<meta property="og:description" content="아우디 공식딜러 KCC오토리움 송파대로전시장 박호영 차장. 2008년부터 아우디 한 브랜드 18년차 — 신차 상담·시승·견적, 2027 Audi Open Haus 전시 안내.">
+<meta property="og:image" content="https://hypark8085.github.io/audi-parkhoyoung/assets/hero.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="2027 Audi Open Haus가 열린 KCC오토리움 송파대로전시장 전경">
+<meta property="og:url" content="https://hypark8085.github.io/audi-parkhoyoung/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아우디 박호영">
+<meta name="twitter:description" content="아우디 공식딜러 KCC오토리움 송파대로전시장 박호영 차장 — 신차 상담·시승·견적 안내.">
+<meta name="twitter:image" content="https://hypark8085.github.io/audi-parkhoyoung/assets/hero.jpg">
+<style>
+/*
+  이 페이지가 될 수 있는 것 셋:
+  1) Open Haus가 열린 밤의 쇼룸 바닥 — 짙은 슬레이트 타일(#0e1013), 그 위를 지나는 레드 카펫(#e1192b), 흰 글자.
+  2) 아우디 열쇠 파우치 — 검은 가죽과 붉은 스티치.
+  3) Open Haus 스탠딩 배너 — 붉은 판에 흰 산세리프.
+  고른 것: 1) 쇼룸 바닥. 바탕은 슬레이트(#0e1013), 카드·패널은 한 단 올린 #171a1f,
+  섹션 경계는 타일 줄눈처럼 얇은 선(#262b33). 차 사진은 레드 카펫 위에 놓인 것처럼
+  캡션의 모델명만 레드로 찍고, 오픈 하우스 안내 타일 하나만 카펫처럼 통째로 레드로 둔다.
+  전시장 간판(2027 Audi Open Haus)은 Barlow Condensed, 인사말은 Hahmlet, 나머지는 Pretendard.
+*/
+:root{
+  --bg:#0e1013;
+  --surface:#171a1f;
+  --surface-2:#1d2127;
+  --line:#262b33;
+  --line-strong:#363d47;
+  --text:#f3f4f6;
+  --text-soft:#d5d9df;
+  --muted:#9aa3ae;
+  --red:#e1192b;
+  --red-hot:#ff4d5a;
+  --red-deep:#a90f1e;
+  --radius:14px;
+  --pad:20px;
+  --max:1060px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);color-scheme:dark;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html.lb-open, html.lb-open body{overflow:hidden}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic","Noto Sans KR",sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(92px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,dl,dd,figure,blockquote{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 20px;border-radius:12px;
+  font-size:16px;font-weight:700;letter-spacing:-.01em;text-decoration:none;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .12s ease, background-color .15s ease, border-color .15s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn svg{flex:none}
+.btn:active{transform:scale(.975)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 24px -10px rgba(225,25,43,.75)}
+.btn-red:hover{background:#ef2134}
+.btn-ghost{background:rgba(14,16,19,.62);color:#fff;border-color:rgba(255,255,255,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:#fff;background:rgba(14,16,19,.78)}
+.btn-line{background:var(--surface);color:var(--text);border-color:var(--line-strong);font-weight:600;min-height:48px;padding:0 16px;font-size:15px}
+.btn-line:hover{border-color:#5a6472;background:var(--surface-2)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;background:#0b0d10;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 44%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg, rgba(8,9,11,.74) 0%, rgba(8,9,11,.14) 18%, rgba(8,9,11,0) 34%, rgba(10,11,13,.38) 50%, rgba(12,13,15,.86) 63%, rgba(14,16,19,.98) 80%, var(--bg) 100%);
+}
+.hero-top{
+  position:absolute;top:0;left:0;right:0;z-index:2;
+  display:flex;align-items:center;gap:10px;
+  padding:calc(16px + env(safe-area-inset-top)) var(--pad) 14px;
+}
+.hero-top .rings{width:52px;height:16px;color:#fff}
+.hero-top span{font-size:13px;font-weight:600;letter-spacing:.02em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.hero-panel{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:680px;
+  min-height:clamp(620px, 94svh, 800px);
+  padding:96px var(--pad) calc(108px + env(safe-area-inset-bottom));
+}
+.hero-copy{width:100%;max-width:var(--max);margin:0 auto}
+.hero-sign{
+  font-family:"Barlow Condensed","Pretendard",sans-serif;
+  font-size:22px;font-weight:600;letter-spacing:.06em;line-height:1;
+  color:var(--red-hot);margin-bottom:14px;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(34px, 9.4vw, 58px);line-height:1.12;font-weight:800;letter-spacing:-.035em;
+  color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35);
+}
+.hero h1 .h1-pre{display:block;font-size:.56em;font-weight:600;letter-spacing:-.02em;color:var(--text-soft);margin-bottom:6px}
+.hero-sub{margin-top:14px;font-size:15px;line-height:1.55;color:var(--text-soft);max-width:30em}
+.hero-cert{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.34);
+  background:rgba(14,16,19,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:15px;font-weight:600;letter-spacing:.05em;color:#fff;
+}
+.hero-cert i{width:7px;height:7px;border-radius:50%;background:var(--red-hot);flex:none}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;max-width:520px}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.band{padding:46px 0 8px}
+.band + .band{border-top:1px solid var(--line);margin-top:38px}
+.band-head{margin-bottom:20px}
+h2{font-size:clamp(23px, 5.6vw, 32px);line-height:1.25;font-weight:800;letter-spacing:-.03em}
+.lead{margin-top:10px;color:var(--muted);font-size:15px;max-width:38em}
+
+/* ---------- greeting ---------- */
+.greet{padding:30px 0 6px}
+.greet blockquote{
+  font-family:Hahmlet,serif;font-weight:400;
+  font-size:clamp(19px, 4.7vw, 26px);line-height:1.78;letter-spacing:-.012em;
+  color:#f6f1e8;
+  padding-left:18px;border-left:3px solid var(--red);
+  max-width:44em;
+}
+.greet .sig{margin-top:16px;padding-left:21px;font-size:14px;color:var(--muted);letter-spacing:.01em}
+
+/* ---------- profile / card ---------- */
+.profile-grid{display:grid;gap:22px}
+.fig-card{position:relative;display:block;width:100%;padding:0;border:0;background:var(--surface);border-radius:var(--radius);overflow:hidden;cursor:zoom-in;-webkit-tap-highlight-color:transparent;box-shadow:0 18px 40px -24px rgba(0,0,0,.9)}
+.fig-card img{width:100%;height:auto}
+.fig-card::after{
+  content:"";position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;
+  background:rgba(14,16,19,.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5M11 8v6M8 11h6'/%3E%3C/svg%3E") center / 18px no-repeat;
+  border:1px solid rgba(255,255,255,.22);
+}
+.fig-card:active{transform:scale(.995)}
+.fig-card .zoom-hint{position:absolute;left:12px;bottom:12px;padding:5px 10px;border-radius:999px;background:rgba(14,16,19,.72);font-size:12px;color:#fff;letter-spacing:.01em}
+.fig-cap{margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.5}
+.card-photo{display:grid;gap:6px}
+.card-photo .cert-chip{
+  display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:2px;
+  padding:6px 11px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);
+  font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:15px;font-weight:600;letter-spacing:.05em;color:var(--text)
+}
+.card-photo .cert-chip i{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
+
+.contact{border-top:1px solid var(--line);margin-top:4px}
+.contact > div{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.contact dt{font-size:13.5px;color:var(--muted);letter-spacing:.02em}
+.contact dd{font-size:15.5px;line-height:1.5;color:var(--text);word-break:keep-all;overflow-wrap:anywhere}
+.contact dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:1px;min-height:44px;display:inline-flex;align-items:center}
+.contact dd a:active{color:var(--red-hot);border-color:var(--red-hot)}
+.contact dd small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.contact dd.plain{display:flex;align-items:center;min-height:0}
+
+/* ---------- gallery ---------- */
+.sign-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sign{
+  font-family:"Barlow Condensed","Pretendard",sans-serif;
+  font-size:clamp(24px, 6vw, 34px);font-weight:600;letter-spacing:.035em;line-height:1.05;
+  color:var(--red-hot);text-transform:uppercase;
+}
+.sign-note{font-size:13.5px;color:var(--muted);letter-spacing:.01em}
+.gallery-grid{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:10px;margin-top:18px}
+.shot{
+  position:relative;display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;
+  border-radius:var(--radius);overflow:hidden;background:var(--surface);cursor:zoom-in;
+  -webkit-tap-highlight-color:transparent;text-align:left;
+}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
+.shot:active img{transform:scale(1.02)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(8,9,11,0) 48%, rgba(8,9,11,.82) 100%);pointer-events:none}
+.shot .tag{
+  position:absolute;left:12px;bottom:38px;z-index:1;
+  font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:19px;font-weight:600;letter-spacing:.06em;line-height:1;color:var(--red-hot);
+}
+.shot .cap{
+  position:absolute;left:12px;right:12px;bottom:12px;z-index:1;
+  font-size:13.5px;line-height:1.4;color:#fff;font-weight:600;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.tile-cta{
+  aspect-ratio:3/4;border-radius:var(--radius);padding:18px 16px calc(16px + env(safe-area-inset-bottom));
+  background:linear-gradient(160deg,#ee2233 0%, var(--red) 45%, var(--red-deep) 100%);
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;color:#fff;
+  box-shadow:0 18px 36px -22px rgba(225,25,43,.9);
+}
+.tile-cta .hd{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:24px;font-weight:600;letter-spacing:.03em;line-height:1.02;text-transform:uppercase}
+.tile-cta p{font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.94)}
+.tile-cta .to{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:19px;letter-spacing:.05em;opacity:.85}
+.tile-cta .btn{width:100%;background:#0e1013;color:#fff;border-color:transparent;min-height:48px;font-size:15px;box-shadow:none}
+.tile-cta .btn:hover{background:#1b1f25}
+
+/* ---------- services ---------- */
+.svc{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--line)}
+.svc li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.svc .num{
+  font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:26px;font-weight:600;line-height:1.1;letter-spacing:.03em;
+  color:var(--red-hot);padding-top:2px;
+}
+.svc h3{font-size:17.5px;font-weight:700;letter-spacing:-.02em;line-height:1.4}
+.svc p{margin-top:4px;font-size:14.5px;line-height:1.55;color:var(--muted)}
+
+/* ---------- visit ---------- */
+.visit-grid{display:grid;gap:12px;margin-top:4px}
+.yt{
+  display:flex;align-items:center;gap:14px;padding:16px;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);text-decoration:none;
+  transition:border-color .15s ease, background-color .15s ease;min-height:76px;
+}
+.yt:hover{border-color:var(--line-strong);background:var(--surface-2)}
+.yt:active{transform:scale(.995)}
+.yt .play{flex:none;width:46px;height:46px;border-radius:12px;background:var(--red);display:grid;place-items:center}
+.yt .play svg{width:20px;height:20px;color:#fff;margin-left:2px}
+.yt .yt-txt{flex:1;min-width:0}
+.yt strong{display:block;font-size:16.5px;font-weight:700;letter-spacing:-.02em;line-height:1.35}
+.yt span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+.yt .arrow{flex:none;width:20px;height:20px;color:var(--muted)}
+.addr{
+  padding:18px 16px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);
+}
+.addr-name{font-size:17px;font-weight:700;letter-spacing:-.02em}
+.addr-line{margin-top:4px;font-size:15px;color:var(--text-soft);line-height:1.55}
+.addr-line .zip{color:var(--muted);font-size:13.5px}
+.addr .map-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+
+/* ---------- footer ---------- */
+.foot{margin-top:46px;padding:26px 0 20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.65}
+.foot strong{display:block;color:var(--text-soft);font-size:14px;font-weight:600;margin-bottom:4px}
+.foot .rings{width:44px;height:14px;color:var(--muted);margin-bottom:10px}
+
+/* ---------- dock ---------- */
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  display:flex;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(14,16,19,.92);
+  border-top:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+}
+.dock a{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:52px;border-radius:12px;font-size:15.5px;font-weight:700;letter-spacing:-.01em;text-decoration:none;
+  -webkit-tap-highlight-color:transparent;transition:transform .12s ease;
+}
+.dock a:active{transform:scale(.975)}
+.dock .d-call{background:var(--red);color:#fff}
+.dock .d-chat{background:var(--surface-2);color:#fff;border:1px solid var(--line-strong)}
+
+/* ---------- lightbox ---------- */
+.lb{
+  position:fixed;inset:0;z-index:100;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:calc(58px + env(safe-area-inset-top)) 14px calc(18px + env(safe-area-inset-bottom));
+  background:rgba(5,6,8,.95);
+  opacity:0;visibility:hidden;transition:opacity .18s ease, visibility .18s ease;
+}
+.lb.open{opacity:1;visibility:visible}
+.lb-fig{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;max-width:100%;max-height:100%;gap:12px}
+.lb-fig img{max-width:100%;max-height:calc(100vh - 210px);max-height:calc(100svh - 210px);width:auto;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 24px 60px -20px rgba(0,0,0,.9)}
+.lb-fig figcaption{font-size:14.5px;color:var(--text-soft);text-align:center;line-height:1.5;max-width:34em}
+.lb-x{
+  position:absolute;top:calc(10px + env(safe-area-inset-top));right:12px;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line-strong);
+  background:rgba(23,26,31,.9);display:grid;place-items:center;cursor:pointer;
+}
+.lb-x svg{width:20px;height:20px;color:#fff}
+.lb-nav{display:flex;align-items:center;gap:18px;margin-top:16px}
+.lb-nav button{
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(23,26,31,.9);
+  display:grid;place-items:center;cursor:pointer;font-size:0;
+}
+.lb-nav button svg{width:20px;height:20px;color:#fff}
+.lb-nav button:disabled{opacity:.3;cursor:default}
+.lb-nav span{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:19px;letter-spacing:.06em;color:var(--text-soft);min-width:56px;text-align:center}
+
+/* ---------- wide ---------- */
+@media (min-width: 720px){
+  :root{--pad:32px}
+  .hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:min(78vh, 720px)}
+  .hero-media{position:relative;inset:auto;order:2;min-height:100%;z-index:auto}
+  .hero-media img{object-position:50% 42%}
+  .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(90deg, var(--bg) 0%, rgba(14,16,19,.96) 38%, rgba(14,16,19,.25) 55%, rgba(14,16,19,0) 70%, rgba(14,16,19,.35) 100%);}
+  .hero-top{position:absolute;top:calc(12px + env(safe-area-inset-top));left:32px;right:auto;padding:0;z-index:3}
+  .hero-top span{color:var(--text-soft);text-shadow:none}
+  .hero-top .rings{color:#fff}
+  .hero-panel{order:1;z-index:2;justify-content:center;min-height:min(78vh, 720px);padding:88px 40px 56px var(--pad)}
+  .hero-copy{max-width:none;margin:0}
+  .hero-cta{max-width:460px}
+  .profile-grid{grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .dock{
+    left:50%;right:auto;transform:translateX(-50%);bottom:16px;width:min(480px, calc(100% - 32px));
+    border:1px solid var(--line-strong);border-radius:18px;
+    padding:8px;background:rgba(20,23,28,.9);
+    box-shadow:0 18px 40px -16px rgba(0,0,0,.85);
+  }
+  .band{padding-top:54px}
+  .greet{padding-top:40px}
+  .foot{padding-bottom:28px}
+}
+@media (min-width: 900px){
+  .gallery-grid{grid-template-columns:repeat(5, minmax(0,1fr));gap:12px}
+}
+@media (max-width: 359px){
+  .hero-cta{grid-template-columns:1fr}
+  .dock a{font-size:14.5px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-media">
+    <img src="assets/hero.jpg" width="900" height="1600" alt="2027 Audi Open Haus가 열린 KCC오토리움 송파대로전시장 전경. A6 레드·블랙·화이트 배너와 바닥의 Audi A6 조형물, 블루·그레이·화이트 전시차" fetchpriority="high">
+  </div>
+
+  <div class="hero-top">
+    <svg class="rings" viewBox="0 0 120 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="18" cy="18" r="14"/><circle cx="46" cy="18" r="14"/><circle cx="74" cy="18" r="14"/><circle cx="102" cy="18" r="14"/></g></svg>
+    <span>아우디 박호영 · KCC오토리움 송파대로전시장</span>
+  </div>
+
+  <div class="hero-panel">
+    <div class="hero-copy">
+      <p class="hero-sign">2027 Audi Open Haus</p>
+      <h1><span class="h1-pre">아우디 공식딜러</span> <span class="h1-name">박호영 차장</span></h1>
+      <p class="hero-sub">2008년부터 아우디 한 브랜드 18년차 · KCC오토리움 송파대로전시장</p>
+      <span class="hero-cert"><i aria-hidden="true"></i>Audi Certified Sales Advisor</span>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="tel:01040468085">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.8a2 2 0 0 1 1.7 2Z"/></svg>
+          전화 상담
+        </a>
+        <a class="btn btn-ghost" href="https://open.kakao.com/o/sfATkS1i" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5a8.3 8.3 0 0 1-.9-3.7A8.4 8.4 0 0 1 12.5 4 8.4 8.4 0 0 1 21 11.5Z"/></svg>
+          카카오톡 1:1 상담
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ GREETING ============ -->
+  <section class="greet wrap" aria-label="새해 인사">
+    <blockquote>“2026년 올 한 해도 정말 고생 많으셨습니다. 새해에는 더 건강하시고 좋은 일만 가득하시길 바랍니다. 신차 상담·시승·견적 언제든 편하게 연락 주세요.”</blockquote>
+    <p class="sig">— 아우디 공식딜러 박호영 차장 드림</p>
+  </section>
+
+  <!-- ============ PROFILE / CARD ============ -->
+  <section class="band wrap" id="profile">
+    <div class="band-head">
+      <h2>프로필 · 공식 명함</h2>
+      <p class="lead">아우디 공식딜러 KCC오토리움(주) 송파대로전시장에서 아우디 한 브랜드만 18년째 상담하고 있습니다.</p>
+    </div>
+
+    <div class="profile-grid">
+      <div class="card-photo">
+        <button type="button" class="fig-card" data-zoom data-src="assets/profile-card.jpg" data-cap="프로필 명함 카드 — 박호영 (Park Ho-Young) · Audi Senior Consultant · Since 2008, dedicated exclusively to the Audi brand." aria-label="프로필 명함 카드 크게 보기">
+          <img src="assets/profile-card.jpg" width="900" height="842" alt="박호영 차장 프로필 명함 카드. 인물 사진과 '박호영 (Park Ho-Young), Audi Senior Consultant, Since 2008, Dedicated exclusively to the AUDI brand' 문구, 연락처" loading="lazy">
+          <span class="zoom-hint">눌러서 크게 보기</span>
+        </button>
+        <p class="fig-cap">Since 2008, Dedicated exclusively to the AUDI brand. — 아우디 한 브랜드만 18년</p>
+        <span class="cert-chip"><i aria-hidden="true"></i>Audi Certified Sales Advisor</span>
+      </div>
+
+      <div>
+        <dl class="contact">
+          <div><dt>소속</dt><dd>아우디공식딜러 KCC오토리움(주)<br><small>송파대로전시장 · 박호영 차장</small></dd></div>
+          <div><dt>모바일</dt><dd><a href="tel:01040468085">010-4046-8085</a></dd></div>
+          <div><dt>전시장 대표</dt><dd><a href="tel:0234349100">02-3434-9100</a></dd></div>
+          <div><dt>팩스</dt><dd class="plain">0504-494-8085</dd></div>
+          <div><dt>이메일</dt><dd class="plain">hoyoung_park@kcc.co.kr</dd></div>
+          <div><dt>웹사이트</dt><dd><a href="https://www.kccautorium.co.kr" target="_blank" rel="noopener">www.kccautorium.co.kr</a></dd></div>
+          <div><dt>주소</dt><dd>05816 서울시 송파구 충민로2길 8<small>KCC오토리움(주) 송파대로전시장</small></dd></div>
+        </dl>
+
+        <figure style="margin-top:18px">
+          <button type="button" class="fig-card" data-zoom data-src="assets/business-card.jpg" data-cap="아우디공식딜러 KCC오토리움(주) 공식 명함 — 박호영 차장 · 송파대로전시장 · Audi Certified Sales Advisor." aria-label="공식 명함 크게 보기">
+            <img src="assets/business-card.jpg" width="820" height="530" alt="아우디 공식 명함. 아우디 링크, Audi Certified Sales Advisor 인증 마크, 박호영 차장 송파대로전시장, KCC오토리움(주) 연락처" loading="lazy">
+            <span class="zoom-hint">눌러서 크게 보기</span>
+          </button>
+          <figcaption class="fig-cap">공식 명함 — 아우디공식딜러 KCC오토리움(주) · 송파대로전시장</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="band wrap" id="open-haus">
+    <div class="band-head">
+      <div class="sign-row">
+        <p class="sign">2027 Audi Open Haus</p>
+        <span class="sign-note">Limited time, Limited offers</span>
+      </div>
+      <h2>지금 전시장에서</h2>
+      <p class="lead">오픈 하우스 기간 동안 송파대로전시장에 전시된 실물 차량과 현장 모습입니다. 사진을 누르면 크게 볼 수 있습니다.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <button type="button" class="shot" data-zoom data-cap="Audi A6 블루 — 2027 Audi Open Haus 레드 카펫 위, 전시장 프론트." aria-label="A6 블루 사진 크게 보기">
+        <img src="assets/a6-blue.jpg" width="900" height="1600" alt="2027 Audi Open Haus 레드 카펫 위에 전시된 블루 신형 A6 프론트" loading="lazy">
+        <span class="tag">A6</span>
+        <span class="cap">A6 블루 — 오픈 하우스 레드 카펫 위</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi A6 그레이 — 전시장 중앙, 2027 Audi Open Haus 카펫과 A6 전시 안내 데칼." aria-label="A6 그레이 사진 크게 보기">
+        <img src="assets/a6-grey.jpg" width="900" height="1600" alt="전시장 중앙에 놓인 그레이 신형 A6 프론트, 2027 Audi Open Haus 레드 카펫" loading="lazy">
+        <span class="tag">A6</span>
+        <span class="cap">A6 그레이 — 전시장 중앙 전시</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi A6 블루 리어 — 리어 램프와 전시장 라인업." aria-label="A6 블루 리어 사진 크게 보기">
+        <img src="assets/a6-blue-rear.jpg" width="900" height="1600" alt="블루 신형 A6의 리어 모습. 리어 램프가 켜져 있는 전시장 전경" loading="lazy">
+        <span class="tag">A6</span>
+        <span class="cap">A6 블루 리어 — 리어 램프</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi A5 화이트 — 2027 Audi Open Haus 레드 카펫 위." aria-label="A5 화이트 사진 크게 보기">
+        <img src="assets/a5-white.jpg" width="900" height="1600" alt="2027 Audi Open Haus 레드 카펫 위에 전시된 화이트 A5 프론트" loading="lazy">
+        <span class="tag">A5</span>
+        <span class="cap">A5 화이트 — 오픈 하우스 전시차</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi Q3 화이트 — 2027 Audi Open Haus 레드 카펫 위." aria-label="Q3 화이트 사진 크게 보기">
+        <img src="assets/q3-white.jpg" width="900" height="1600" alt="2027 Audi Open Haus 레드 카펫 위에 전시된 화이트 Q3 프론트" loading="lazy">
+        <span class="tag">Q3</span>
+        <span class="cap">Q3 화이트 — 오픈 하우스 전시차</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi Q7 TFSI quattro — 창문의 Audi Open Haus 레드 스티커와 실내." aria-label="Q7 TFSI quattro 사진 크게 보기">
+        <img src="assets/q7-window.jpg" width="900" height="1598" alt="화이트 Q7 TFSI quattro의 창문에 붙은 Audi Open Haus 레드 스티커와 실내" loading="lazy">
+        <span class="tag">Q7</span>
+        <span class="cap">Q7 TFSI quattro — 오픈 하우스 스티커</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi Open Haus 스탠딩 배너 — Limited time, Limited offers." aria-label="오픈 하우스 스탠딩 배너 사진 크게 보기">
+        <img src="assets/banner-red.jpg" width="900" height="1598" alt="Audi Open Haus와 Limited time, Limited offers가 적힌 레드 스탠딩 배너" loading="lazy">
+        <span class="tag">OPEN HAUS</span>
+        <span class="cap">레드 스탠딩 배너 — Limited time, Limited offers</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="Audi Open Haus 천장 배너 — 블랙과 레드." aria-label="천장 배너 사진 크게 보기">
+        <img src="assets/banner-ceiling.jpg" width="900" height="1598" alt="전시장 천장에 매달린 블랙과 레드 Audi Open Haus 배너" loading="lazy">
+        <span class="tag">OPEN HAUS</span>
+        <span class="cap">천장 배너 — 블랙 &amp; 레드</span>
+      </button>
+
+      <button type="button" class="shot" data-zoom data-cap="쇼룸 바닥 레드 Audi Open Haus 데칼과 다크 차량 프론트." aria-label="바닥 데칼 사진 크게 보기">
+        <img src="assets/floor-decal.jpg" width="900" height="1598" alt="전시장 바닥에 붙은 레드 Audi Open Haus 데칼과 다크 차량의 프론트 범퍼" loading="lazy">
+        <span class="tag">OPEN HAUS</span>
+        <span class="cap">쇼룸 바닥 — 레드 Open Haus 데칼</span>
+      </button>
+
+      <div class="tile-cta">
+        <div>
+          <p class="hd">Limited time,<br>Limited offers</p>
+          <p style="margin-top:10px">오픈 하우스 기간 한정 혜택과 정확한 프로모션 조건은 방문·상담 시점에 1:1로 안내드립니다.</p>
+        </div>
+        <a class="btn" href="tel:01040468085">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.8a2 2 0 0 1 1.7 2Z"/></svg>
+          전화로 문의하기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="band wrap" id="service">
+    <div class="band-head">
+      <h2>이런 상담을 도와드립니다</h2>
+    </div>
+    <ol class="svc">
+      <li>
+        <span class="num" aria-hidden="true">01</span>
+        <div>
+          <h3>신차 견적 · 프로모션 안내</h3>
+          <p>현재 시점의 프로모션과 원하시는 옵션을 반영해 1:1 맞춤 견적을 안내드립니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">02</span>
+        <div>
+          <h3>시승 예약 · 전시장 방문 안내</h3>
+          <p>원하시는 차종과 시간에 맞춰 시승 일정과 방문 안내를 도와드립니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">03</span>
+        <div>
+          <h3>법인 · 리스 · 장기렌트 · 할부 금융 상담</h3>
+          <p>법인 구매, 리스, 장기렌트, 할부 등 조건에 맞는 구매 방식을 함께 살펴봅니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">04</span>
+        <div>
+          <h3>기존 차량 매각(트레이드인) 문의</h3>
+          <p>타고 계신 차량의 시세와 갈아타기 플랜을 함께 안내드립니다.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="band wrap" id="visit">
+    <div class="band-head">
+      <h2>채널 &amp; 오시는 길</h2>
+    </div>
+    <div class="visit-grid">
+      <a class="yt" href="https://www.youtube.com/@hypark8085" target="_blank" rel="noopener">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+        <span class="yt-txt">
+          <strong>유튜브 채널 ‘킹스맨.’</strong>
+          <span>@hypark8085 · 전시장 실물 영상 &amp; 쇼츠</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+
+      <div class="addr">
+        <p class="addr-name">KCC오토리움 송파대로전시장</p>
+        <p class="addr-line">서울특별시 송파구 충민로2길 8 <span class="zip">(05816)</span></p>
+        <div class="map-btns">
+          <a class="btn btn-line" href="https://map.naver.com/p/search/KCC%EC%98%A4%ED%86%A0%EB%A6%AC%EC%9B%80%20%EC%86%A1%ED%8C%8C%EB%8C%80%EB%A1%9C%EC%A0%84%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            네이버 지도
+          </a>
+          <a class="btn btn-line" href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EC%B6%A9%EB%AF%BC%EB%A1%9C2%EA%B8%B8%208" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            카카오맵
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot wrap">
+    <svg class="rings" viewBox="0 0 120 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="18" cy="18" r="14"/><circle cx="46" cy="18" r="14"/><circle cx="74" cy="18" r="14"/><circle cx="102" cy="18" r="14"/></g></svg>
+    <strong>아우디공식딜러 KCC오토리움(주) · 송파대로전시장 · 박호영 차장</strong>
+    <p>표시된 차량 전시와 오픈 하우스 내용은 촬영·방문 시점 기준이며, 정확한 프로모션 조건과 재고는 상담 시점에 안내드립니다.</p>
+  </footer>
+</main>
+
+<!-- ============ DOCK ============ -->
+<nav class="dock" aria-label="빠른 상담">
+  <a class="d-call" href="tel:01040468085">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.8a2 2 0 0 1 1.7 2Z"/></svg>
+    전화 상담
+  </a>
+  <a class="d-chat" href="https://open.kakao.com/o/sfATkS1i" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5a8.3 8.3 0 0 1-.9-3.7A8.4 8.4 0 0 1 12.5 4 8.4 8.4 0 0 1 21 11.5Z"/></svg>
+    카톡 1:1 상담
+  </a>
+</nav>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기" aria-hidden="true">
+  <button type="button" class="lb-x" id="lb-x" aria-label="닫기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <figure class="lb-fig" id="lb-fig">
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <div class="lb-nav">
+    <button type="button" id="lb-prev" aria-label="이전 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <span id="lb-count" aria-live="polite">1 / 1</span>
+    <button type="button" id="lb-next" aria-label="다음 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-zoom]'));
+  if (!items.length) return;
+
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lbCount = document.getElementById('lb-count');
+  var btnPrev = document.getElementById('lb-prev');
+  var btnNext = document.getElementById('lb-next');
+  var btnClose = document.getElementById('lb-x');
+  var fig = document.getElementById('lb-fig');
+  var idx = 0;
+  var lastFocus = null;
+
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var el = items[idx];
+    var img = el.querySelector('img');
+    var src = el.getAttribute('data-src') || (img ? img.getAttribute('src') : '');
+    var cap = el.getAttribute('data-cap') || '';
+    var alt = (img && img.getAttribute('alt')) || cap;
+    lbImg.setAttribute('src', src);
+    lbImg.setAttribute('alt', alt);
+    lbCap.textContent = cap;
+    lbCount.textContent = (idx + 1) + ' / ' + items.length;
+    lbImg.style.maxHeight = '';
+  }
+
+  function open(i) {
+    lastFocus = document.activeElement;
+    show(i);
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('lb-open');
+    btnClose.focus();
+  }
+
+  function close() {
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('lb-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  items.forEach(function (el, i) {
+    el.addEventListener('click', function () { open(i); });
+  });
+
+  btnClose.addEventListener('click', close);
+  btnPrev.addEventListener('click', function () { show(idx - 1); });
+  btnNext.addEventListener('click', function () { show(idx + 1); });
+
+  lb.addEventListener('click', function (e) {
+    if (e.target === lb) close();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(idx - 1);
+    else if (e.key === 'ArrowRight') show(idx + 1);
+  });
+
+  var startX = 0, startY = 0, tracking = false;
+  fig.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+    tracking = true;
+  }, { passive: true });
+  fig.addEventListener('touchend', function (e) {
+    if (!tracking) return;
+    tracking = false;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - startX;
+    var dy = t.clientY - startY;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+      show(dx < 0 ? idx + 1 : idx - 1);
+    } else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) {
+      close();
+    }
+  }, { passive: true });
+
+  // preload the remaining photos once the page is idle
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      items.forEach(function (el) {
+        var img = el.querySelector('img');
+        if (!img) return;
+        var pre = new Image();
+        pre.src = img.getAttribute('src');
+      });
+    }, 600);
+  });
+})();
+</script>
+</body>
+</html>
